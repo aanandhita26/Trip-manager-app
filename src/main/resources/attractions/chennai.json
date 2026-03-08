@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Marina Beach",
+    "address": "Marina Beach Road, Chennai",
+    "distanceFromCenter": "3 km",
+    "rating": 4.3,
+    "ticketPrice": 0,
+    "description": "Second longest urban beach in the world",
+    "category": "Nature",
+    "bestTimeToVisit": "Early morning or evening",
+    "visitDuration": "2-3 hours"
+  },
+  {
+    "id": 2,
+    "name": "Kapaleeshwarar Temple",
+    "address": "Mylapore, Chennai",
+    "distanceFromCenter": "5 km",
+    "rating": 4.4,
+    "ticketPrice": 0,
+    "description": "Hindu temple dedicated to Lord Shiva",
+    "category": "Religious",
+    "bestTimeToVisit": "Morning or evening",
+    "visitDuration": "1-2 hours"
+  },
+  {
+    "id": 3,
+    "name": "Fort St. George",
+    "address": "Rajaji Salai, Chennai",
+    "distanceFromCenter": "2 km",
+    "rating": 4.2,
+    "ticketPrice": 15,
+    "description": "First English fortress in India, built in 1644",
+    "category": "Historical",
+    "bestTimeToVisit": "October to March",
+    "visitDuration": "2-3 hours"
+  },
+  {
+    "id": 4,
+    "name": "Government Museum",
+    "address": "Egmore, Chennai",
+    "distanceFromCenter": "4 km",
+    "rating": 4.0,
+    "ticketPrice": 10,
+    "description": "Second oldest museum in India",
+    "category": "Educational",
+    "bestTimeToVisit": "Throughout the year",
+    "visitDuration": "2-3 hours"
+  }
+]

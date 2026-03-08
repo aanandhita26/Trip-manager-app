@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Taj Krishna",
+    "rating": 4.5,
+    "address": "Road No. 1, Banjara Hills, Hyderabad",
+    "foodType": "Both",
+    "pricePerNight": 12000,
+    "amenities": ["Swimming Pool", "Spa", "Free WiFi", "Restaurant"],
+    "bookingLink": "https://www.makemytrip.com/hotels/taj_krishna_hyderabad-hotels-hyderabad.html"
+  },
+  {
+    "id": 2,
+    "name": "Park Hyatt",
+    "rating": 4.6,
+    "address": "Road No. 2, Banjara Hills, Hyderabad",
+    "foodType": "Both",
+    "pricePerNight": 15000,
+    "amenities": ["Swimming Pool", "Fitness Center", "Business Center"],
+    "bookingLink": "https://www.booking.com/hotel/in/park-hyatt-hyderabad.html"
+  },
+  {
+    "id": 3,
+    "name": "ITC Kakatiya",
+    "rating": 4.4,
+    "address": "Begumpet, Hyderabad",
+    "foodType": "Both",
+    "pricePerNight": 9000,
+    "amenities": ["Swimming Pool", "Multiple Restaurants", "Spa"],
+    "bookingLink": "https://www.makemytrip.com/hotels/itc_kakatiya_hyderabad-hotels-hyderabad.html"
+  },
+  {
+    "id": 4,
+    "name": "Green Bawarchi",
+    "rating": 4.2,
+    "address": "Hitech City, Hyderabad",
+    "foodType": "Veg",
+    "pricePerNight": 5000,
+    "amenities": ["Free WiFi", "Restaurant", "Parking"],
+    "bookingLink": "https://www.booking.com/hotel/in/green-bawarchi-hyderabad.html"
+  }
+]

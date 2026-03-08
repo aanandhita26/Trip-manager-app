@@ -1,0 +1,72 @@
+[ {
+  "id" : 3,
+  "name" : "Chennai visit",
+  "destinationCity" : "Chennai",
+  "startDate" : "2025-12-12",
+  "endDate" : "2025-12-14",
+  "totalBudget" : 12000.0,
+  "budgetCategories" : [ {
+    "id" : 1,
+    "categoryName" : "Food",
+    "allocatedAmount" : 2000.0,
+    "spentAmount" : 70.0
+  }, {
+    "id" : 2,
+    "categoryName" : "Accomodation",
+    "allocatedAmount" : 6000.0,
+    "spentAmount" : 3500.0
+  }, {
+    "id" : 3,
+    "categoryName" : "Travel",
+    "allocatedAmount" : 3000.0,
+    "spentAmount" : 500.0
+  }, {
+    "id" : 4,
+    "categoryName" : "Gifts",
+    "allocatedAmount" : 500.0,
+    "spentAmount" : 50.0
+  } ],
+  "expenses" : [ {
+    "id" : 1,
+    "description" : "Dosa",
+    "amount" : 70.0,
+    "date" : "2025-11-11",
+    "category" : "Food"
+  }, {
+    "id" : 2,
+    "description" : "Taj Hotel",
+    "amount" : 3500.0,
+    "date" : "2025-11-11",
+    "category" : "Accomodation"
+  }, {
+    "id" : 3,
+    "description" : "Temple",
+    "amount" : 500.0,
+    "date" : "2025-11-11",
+    "category" : "Travel"
+  }, {
+    "id" : 4,
+    "description" : "Bags",
+    "amount" : 50.0,
+    "date" : "2025-11-11",
+    "category" : "Gifts"
+  } ],
+  "images" : [ {
+    "id" : 1,
+    "fileName" : "807fa107-f7b9-400e-be7e-8401107db019.jpg",
+    "filePath" : "/uploads/3/807fa107-f7b9-400e-be7e-8401107db019.jpg",
+    "description" : "Went to mylapore",
+    "uploadDate" : "2025-11-11 21:37:13",
+    "fileSize" : 196337
+  } ]
+}, {
+  "id" : 4,
+  "name" : "Hyderabad  visit",
+  "destinationCity" : "Hyderabad",
+  "startDate" : "2025-12-14",
+  "endDate" : "2025-12-30",
+  "totalBudget" : 10000.0,
+  "budgetCategories" : [ ],
+  "expenses" : [ ],
+  "images" : [ ]
+} ]

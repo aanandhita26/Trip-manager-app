@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Taj Coromandel",
+    "rating": 4.7,
+    "address": "Nungambakkam, Chennai",
+    "foodType": "Both",
+    "pricePerNight": 14000,
+    "amenities": ["Swimming Pool", "Spa", "Fine Dining", "Business Center"],
+    "bookingLink": "https://www.makemytrip.com/hotels/taj_coromandel_chennai-hotels-chennai.html"
+  },
+  {
+    "id": 2,
+    "name": "ITC Grand Chola",
+    "rating": 4.8,
+    "address": "Guindy, Chennai",
+    "foodType": "Both",
+    "pricePerNight": 16000,
+    "amenities": ["Luxury Spa", "Multiple Pools", "11 Restaurants"],
+    "bookingLink": "https://www.booking.com/hotel/in/itc-grand-chola-chennai.html"
+  },
+  {
+    "id": 3,
+    "name": "Radisson Blu",
+    "rating": 4.3,
+    "address": "Egmore, Chennai",
+    "foodType": "Both",
+    "pricePerNight": 8000,
+    "amenities": ["Pool", "Fitness Center", "Restaurant"],
+    "bookingLink": "https://www.makemytrip.com/hotels/radisson_blu_chennai-hotels-chennai.html"
+  },
+  {
+    "id": 4,
+    "name": "Saravana Bhavan",
+    "rating": 4.1,
+    "address": "T.Nagar, Chennai",
+    "foodType": "Veg",
+    "pricePerNight": 3000,
+    "amenities": ["Free WiFi", "Restaurant", "Room Service"],
+    "bookingLink": "https://www.booking.com/hotel/in/saravana-bhavan-chennai.html"
+  }
+]

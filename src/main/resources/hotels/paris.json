@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Hotel Ritz Paris",
+    "rating": 4.9,
+    "address": "15 Place Vendôme, Paris",
+    "foodType": "Both",
+    "pricePerNight": 25000,
+    "amenities": ["Luxury Spa", "Fine Dining", "Butler Service", "Pool"],
+    "bookingLink": "https://www.booking.com/hotel/fr/ritz-paris.html"
+  },
+  {
+    "id": 2,
+    "name": "Le Bristol Paris",
+    "rating": 4.8,
+    "address": "112 Rue du Faubourg Saint-Honoré, Paris",
+    "foodType": "Both",
+    "pricePerNight": 22000,
+    "amenities": ["Rooftop Pool", "3-Star Restaurant", "Spa"],
+    "bookingLink": "https://www.makemytrip.com/international/le_bristol_paris-hotels-paris.html"
+  },
+  {
+    "id": 3,
+    "name": "Hotel du Louvre",
+    "rating": 4.4,
+    "address": "Place André Malraux, Paris",
+    "foodType": "Both",
+    "pricePerNight": 12000,
+    "amenities": ["Historic Building", "Central Location", "Bar"],
+    "bookingLink": "https://www.booking.com/hotel/fr/du-louvre.html"
+  },
+  {
+    "id": 4,
+    "name": "Ibis Paris Tour Eiffel",
+    "rating": 4.0,
+    "address": "Rue de l'Université, Paris",
+    "foodType": "Both",
+    "pricePerNight": 6000,
+    "amenities": ["Near Eiffel Tower", "Free WiFi", "Breakfast Included"],
+    "bookingLink": "https://www.makemytrip.com/international/ibis_paris_tour_eiffel-hotels-paris.html"
+  }
+]

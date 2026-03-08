@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Eiffel Tower",
+    "address": "Champ de Mars, 5 Avenue Anatole France, Paris",
+    "distanceFromCenter": "3 km",
+    "rating": 4.8,
+    "ticketPrice": 26,
+    "description": "Iconic iron tower and global cultural icon of France",
+    "category": "Landmark",
+    "bestTimeToVisit": "Early morning or late evening",
+    "visitDuration": "2-3 hours"
+  },
+  {
+    "id": 2,
+    "name": "Louvre Museum",
+    "address": "Rue de Rivoli, Paris",
+    "distanceFromCenter": "1 km",
+    "rating": 4.7,
+    "ticketPrice": 17,
+    "description": "World's largest art museum and historic monument",
+    "category": "Museum",
+    "bestTimeToVisit": "Weekday mornings",
+    "visitDuration": "4-6 hours"
+  },
+  {
+    "id": 3,
+    "name": "Notre-Dame Cathedral",
+    "address": "6 Parvis Notre-Dame - Pl. Jean-Paul II, Paris",
+    "distanceFromCenter": "2 km",
+    "rating": 4.6,
+    "ticketPrice": 0,
+    "description": "Medieval Catholic cathedral on the Île de la Cité",
+    "category": "Religious",
+    "bestTimeToVisit": "Morning",
+    "visitDuration": "1-2 hours"
+  },
+  {
+    "id": 4,
+    "name": "Arc de Triomphe",
+    "address": "Place Charles de Gaulle, Paris",
+    "distanceFromCenter": "3 km",
+    "rating": 4.5,
+    "ticketPrice": 13,
+    "description": "Honors those who fought and died for France",
+    "category": "Historical",
+    "bestTimeToVisit": "Evening for city lights",
+    "visitDuration": "1-2 hours"
+  }
+]

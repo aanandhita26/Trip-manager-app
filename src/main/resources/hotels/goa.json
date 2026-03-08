@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Taj Fort Aguada Resort",
+    "rating": 4.7,
+    "address": "Sinquerim, Goa",
+    "foodType": "Both",
+    "pricePerNight": 18000,
+    "amenities": ["Private Beach", "Multiple Pools", "Spa", "Water Sports"],
+    "bookingLink": "https://www.makemytrip.com/hotels/taj_fort_aguada_resort_goa-hotels-goa.html"
+  },
+  {
+    "id": 2,
+    "name": "W Goa",
+    "rating": 4.6,
+    "address": "Vagator, Goa",
+    "foodType": "Both",
+    "pricePerNight": 16000,
+    "amenities": ["Beach Access", "Pool Parties", "Luxury Spa", "Bars"],
+    "bookingLink": "https://www.booking.com/hotel/in/w-goa.html"
+  },
+  {
+    "id": 3,
+    "name": "Alila Diwa Goa",
+    "rating": 4.5,
+    "address": "Majorda, Goa",
+    "foodType": "Both",
+    "pricePerNight": 11000,
+    "amenities": ["Infinity Pool", "Spa", "Rice Fields View", "Restaurants"],
+    "bookingLink": "https://www.makemytrip.com/hotels/alila_diwa_goa-hotels-goa.html"
+  },
+  {
+    "id": 4,
+    "name": "Bean Me Up",
+    "rating": 4.2,
+    "address": "Anjuna, Goa",
+    "foodType": "Veg",
+    "pricePerNight": 4000,
+    "amenities": ["Vegan Restaurant", "Yoga Classes", "Garden Setting"],
+    "bookingLink": "https://www.booking.com/hotel/in/bean-me-up-goa.html"
+  }
+]

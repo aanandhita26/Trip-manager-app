@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Charminar",
+    "address": "Charminar Road, Hyderabad",
+    "distanceFromCenter": "2 km",
+    "rating": 4.5,
+    "ticketPrice": 50,
+    "description": "Historic monument and mosque built in 1591",
+    "category": "Historical",
+    "bestTimeToVisit": "October to February",
+    "visitDuration": "1-2 hours"
+  },
+  {
+    "id": 2,
+    "name": "Golconda Fort",
+    "address": "Khair Complex, Hyderabad",
+    "distanceFromCenter": "11 km",
+    "rating": 4.6,
+    "ticketPrice": 100,
+    "description": "Fortified citadel and early capital city of the Qutb Shahi dynasty",
+    "category": "Historical",
+    "bestTimeToVisit": "October to March",
+    "visitDuration": "3-4 hours"
+  },
+  {
+    "id": 3,
+    "name": "Ramoji Film City",
+    "address": "Anajpur, Hyderabad",
+    "distanceFromCenter": "25 km",
+    "rating": 4.4,
+    "ticketPrice": 1150,
+    "description": "World's largest integrated film city",
+    "category": "Entertainment",
+    "bestTimeToVisit": "Throughout the year",
+    "visitDuration": "Full day"
+  },
+  {
+    "id": 4,
+    "name": "Hussain Sagar Lake",
+    "address": "Heart of the City, Hyderabad",
+    "distanceFromCenter": "3 km",
+    "rating": 4.2,
+    "ticketPrice": 0,
+    "description": "Heart-shaped lake with Buddha statue in the middle",
+    "category": "Nature",
+    "bestTimeToVisit": "Evening",
+    "visitDuration": "2-3 hours"
+  }
+]

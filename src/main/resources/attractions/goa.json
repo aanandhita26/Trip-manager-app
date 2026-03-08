@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Baga Beach",
+    "address": "Baga, North Goa",
+    "distanceFromCenter": "15 km",
+    "rating": 4.4,
+    "ticketPrice": 0,
+    "description": "Famous beach known for nightlife and water sports",
+    "category": "Beach",
+    "bestTimeToVisit": "November to February",
+    "visitDuration": "3-4 hours"
+  },
+  {
+    "id": 2,
+    "name": "Basilica of Bom Jesus",
+    "address": "Old Goa Road, Goa Velha",
+    "distanceFromCenter": "10 km",
+    "rating": 4.5,
+    "ticketPrice": 0,
+    "description": "UNESCO World Heritage Site with St. Francis Xavier's tomb",
+    "category": "Religious",
+    "bestTimeToVisit": "Morning",
+    "visitDuration": "1-2 hours"
+  },
+  {
+    "id": 3,
+    "name": "Dudhsagar Falls",
+    "address": "Sonaulim, Goa",
+    "distanceFromCenter": "60 km",
+    "rating": 4.7,
+    "ticketPrice": 50,
+    "description": "Four-tiered waterfall on Mandovi River",
+    "category": "Nature",
+    "bestTimeToVisit": "Monsoon season",
+    "visitDuration": "Full day"
+  },
+  {
+    "id": 4,
+    "name": "Fort Aguada",
+    "address": "Sinquerim, Goa",
+    "distanceFromCenter": "18 km",
+    "rating": 4.3,
+    "ticketPrice": 0,
+    "description": "17th-century Portuguese fort overlooking Arabian Sea",
+    "category": "Historical",
+    "bestTimeToVisit": "Evening for sunset",
+    "visitDuration": "1-2 hours"
+  }
+]
